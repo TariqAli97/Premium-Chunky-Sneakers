@@ -1,26 +1,73 @@
-# 👨‍💻 Tariq Ali Dev
+# Welcome to your Lovable project
 
-### Frontend Developer | HTML • CSS • JavaScript • Bootstrap
+## Project info
 
-Hi! I'm **Tariq Ali**, a passionate frontend developer with strong skills in building responsive and user-friendly websites using **HTML**, **CSS**, **JavaScript**, and **Bootstrap**. I love crafting beautiful, functional web interfaces and can create all types of websites — from simple static pages to fully responsive and interactive designs.
+**URL**: https://lovable.dev/projects/c9819bcb-eff3-4d78-b801-890b0c270388
 
----
+## How can I edit this code?
 
-## 🛠️ What I Can Do
+There are several ways of editing your application.
 
-- Build responsive websites using modern web standards
-- Create pixel-perfect UI designs
-- Add interactivity with JavaScript
-- Develop websites with Bootstrap for faster design
-- Ensure cross-browser and mobile compatibility
+**Use Lovable**
 
----
+Simply visit the [Lovable Project](https://lovable.dev/projects/c9819bcb-eff3-4d78-b801-890b0c270388) and start prompting.
 
-## 🌐 Connect with Me
+Changes made via Lovable will be committed automatically to this repo.
 
-- 📧 Email: digitaltariq97@gmail.com  
-- 💻 GitHub: [github.com/TariqAli97/Tariq-Ali](https://github.com/TariqAli97/Tariq-Ali)
+**Use your preferred IDE**
 
----
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-> *“Code is not just code, it’s an experience.”*
+The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+
+Follow these steps:
+
+```sh
+# Step 1: Clone the repository using the project's Git URL.
+git clone <YOUR_GIT_URL>
+
+# Step 2: Navigate to the project directory.
+cd <YOUR_PROJECT_NAME>
+
+# Step 3: Install the necessary dependencies.
+npm i
+
+# Step 4: Start the development server with auto-reloading and an instant preview.
+npm run dev
+```
+
+**Edit a file directly in GitHub**
+
+- Navigate to the desired file(s).
+- Click the "Edit" button (pencil icon) at the top right of the file view.
+- Make your changes and commit the changes.
+
+**Use GitHub Codespaces**
+
+- Navigate to the main page of your repository.
+- Click on the "Code" button (green button) near the top right.
+- Select the "Codespaces" tab.
+- Click on "New codespace" to launch a new Codespace environment.
+- Edit files directly within the Codespace and commit and push your changes once you're done.
+
+## What technologies are used for this project?
+
+This project is built with:
+
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS
+
+## How can I deploy this project?
+
+Simply open [Lovable](https://lovable.dev/projects/c9819bcb-eff3-4d78-b801-890b0c270388) and click on Share -> Publish.
+
+## Can I connect a custom domain to my Lovable project?
+
+Yes, you can!
+
+To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+
+Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
